@@ -1,0 +1,20 @@
+set,file,page,category,document_error
+extended,0022.pdf,1,failure,"data/inputs/0022.pdf: PDF parse Error: ""data/inputs/0022.pdf: PDF parse"""
+extended,0022.pdf,2,failure,"data/inputs/0022.pdf: PDF parse Error: ""data/inputs/0022.pdf: PDF parse"""
+extended,0024.pdf,1,failure,"data/inputs/0024.pdf: PDF parse Error: ""data/inputs/0024.pdf: PDF parse"""
+extended,0024.pdf,2,failure,"data/inputs/0024.pdf: PDF parse Error: ""data/inputs/0024.pdf: PDF parse"""
+extended,0025.pdf,1,failure,"data/inputs/0025.pdf: hex Error: ""data/inputs/0025.pdf: hex"""
+extended,0025.pdf,2,failure,"data/inputs/0025.pdf: hex Error: ""data/inputs/0025.pdf: hex"""
+extended,0028.pdf,1,failure,"data/inputs/0028.pdf: PDF parse Error: ""data/inputs/0028.pdf: PDF parse"""
+extended,0029.pdf,1,failure,"data/inputs/0029.pdf: font dictionary Error: ""data/inputs/0029.pdf: font dictionary"""
+extended,0029.pdf,2,failure,"data/inputs/0029.pdf: font dictionary Error: ""data/inputs/0029.pdf: font dictionary"""
+extended,0037.pdf,1,failure,"data/inputs/0037.pdf: PDF parse Error: ""data/inputs/0037.pdf: PDF parse"""
+extended,0037.pdf,2,failure,"data/inputs/0037.pdf: PDF parse Error: ""data/inputs/0037.pdf: PDF parse"""
+extended,0134.pdf,1,failure,"data/inputs/0134.pdf: number Error: ""data/inputs/0134.pdf: number"""
+extended,0274.pdf,1,other,
+extended,0280.pdf,64,other,
+extended,0326.pdf,3,other,
+extended,0390.pdf,2,other,
+extended,0395.pdf,19,other,
+extended,0412.pdf,55,other,
+extended,0412.pdf,57,other,

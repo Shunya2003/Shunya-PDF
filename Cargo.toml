@@ -1,0 +1,25 @@
+[package]
+name = "shunya_engine"
+version = "0.23.0"
+edition = "2021"
+rust-version = "1.90"
+license = "MIT"
+description = "Fast, lightweight native Rust PDF text extraction, Markdown conversion, search, and editing toolkit"
+default-run = "shunya_engine"
+
+[dependencies]
+lopdf={version="=0.38.0",path="vendor/lopdf",default-features=false}
+rayon = "=1.10.0"
+memchr = "2.7"
+flate2 = {version="=1.1.2",features=["zlib-rs"]}
+bumpalo = "3"
+hayro-syntax = "=0.3.0"
+memmap2 = "0.9"
+crc32fast = "1.5"
+rand = "0.9"
+
+[features]
+compat=[]
+
+[lib]
+crate-type=["rlib","cdylib"]

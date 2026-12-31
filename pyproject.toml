@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shunyapdf"
+version = "0.23.0"
+description = "Fast, lightweight, MIT-licensed native Rust PDF extraction, Markdown, search, rendering, redaction, signing, and editing toolkit"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+keywords = ["pdf", "rust", "markdown", "redaction", "rendering", "signing"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Rust",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Text Processing",
+]
+
+[tool.setuptools]
+py-modules = ["shunyapdf", "shunya", "shunya_tool", "shunya_render"]
+
+[tool.setuptools.data-files]
+"bin" = ["bin/shunya_engine", "bin/shunya_tool", "bin/shunya_render", "bin/libshunya_engine.dylib"]

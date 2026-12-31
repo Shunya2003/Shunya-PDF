@@ -1,0 +1,2501 @@
+[
+ {
+  "source": "jsvine/pdfplumber-stable/examples/pdfs/ag-energy-round-up-2017-02-24.pdf",
+  "sha256": "4b9774416291f79421a85fac7ecbb8bf2bc625df9a7207d9dcd3ba845f3146fb",
+  "pages": 1,
+  "file": "0001.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/examples/pdfs/background-checks.pdf",
+  "sha256": "4f0ae6e017b0e97de211da8fd97316e55bd927af5740d6ce95e1b7b1539f9407",
+  "pages": 1,
+  "file": "0002.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/examples/pdfs/ca-warn-report.pdf",
+  "sha256": "f52f80bd057313c8abec2e854c65c4d96658e72744c836e81d3048d8a5861046",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/examples/pdfs/san-jose-pd-firearm-sample.pdf",
+  "sha256": "9ad73ac371e7c9479c0ac4fe6a2741d50b5ba70698b588b1b8eefac6513ee187",
+  "pages": 1,
+  "file": "0004.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/150109DSP-Milw-505-90D.pdf",
+  "sha256": "901409e8e3d504a07ca1793e0b05d4b58e333760026dc1996d27edee9365a513",
+  "pages": 2,
+  "file": "0005.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/2023-06-20-PV.pdf",
+  "sha256": "8e01f32e6a40f956aad593b0e54c5cec7684285ff4be0c7b754dce3711c67bb4",
+  "pages": 2,
+  "file": "0006.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/WARN-Report-for-7-1-2015-to-03-25-2016.pdf",
+  "sha256": "f52f80bd057313c8abec2e854c65c4d96658e72744c836e81d3048d8a5861046",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/annotations-rotated-180.pdf",
+  "sha256": "b8910d64033eeb7560e11a1bbc397751261597f8bc781ba79ca1a77362386ceb",
+  "pages": 1,
+  "file": "0008.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/annotations-rotated-270.pdf",
+  "sha256": "2fa32eb26559bd5762e70bc8f1bb85d05dd5ae2d15c2fe1e4910b05d468cf65b",
+  "pages": 1,
+  "file": "0009.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/annotations-rotated-90.pdf",
+  "sha256": "0c680ab11ec73b71cd879d5af80f698dfbfce1d1e2086365fbacb6225fd23468",
+  "pages": 1,
+  "file": "0010.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/annotations-unicode-issues.pdf",
+  "sha256": "e774f5c98d25a725ca2163a52b9cd36113a9694bf4a07b452e3819bf3b268250",
+  "pages": 1,
+  "file": "0011.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/annotations.pdf",
+  "sha256": "ad2a4eee7b71d554f37b4e37f2447e106f0751b70b673bc0ab7c46c851d451b9",
+  "pages": 1,
+  "file": "0012.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/chelsea_pdta.pdf",
+  "sha256": "e9823b5527fed648c9b4a891b0c018d75a4acfa3697f9bfa91b2f8e5097579e0",
+  "pages": 65,
+  "file": "0013.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/cupertino_usd_4-6-16.pdf",
+  "sha256": "944ab863d7c83521d6250cc8682d2c985a6ae82622de1d461bb80c21a654206a",
+  "pages": 1,
+  "file": "0014.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/empty.pdf",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "skip": "open error"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/extra-attrs-example.pdf",
+  "sha256": "76cfc3645bdb76d2e670774ea1dc474b9ab0e3f1599f82403ab095a349f19a98",
+  "pages": 1,
+  "file": "0016.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/federal-register-2020-17221.pdf",
+  "sha256": "ac419e4e084ea7a7a33a7be3f129dd07bc705b1a9e45ad751e33357f17d60f5c",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/figure_structure.pdf",
+  "sha256": "46ffbb251fbefd6f0b0e7410f504a3b0370f7f5c98f374b10cd1907fb400ee65",
+  "pages": 1,
+  "file": "0018.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/4591020179783680.pdf",
+  "sha256": "1fa395f36909b6bae45a86b0611f95bd7bbc07ef6d8fe3c01b4bc9651d89888c",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/4646567755972608.pdf",
+  "sha256": "c2c4efbc27e61f7302f25b69a790b3bc0c41c88c21745704d0f64510f5b2efd2",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/4652594248613888.pdf",
+  "sha256": "bc7cac33fa6a69568661a9a0db515402e029c4f4f4b46f3b949610d8bfed89c0",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/4691742750474240.pdf",
+  "sha256": "28ba22794afc99978a51006cdca55f2561aa8e8e731d46e19eb8bd6c522a856d",
+  "pages": 2,
+  "file": "0022.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/4715311080734720.pdf",
+  "sha256": "0c0bd494344002b53edf0f3dfbcdd769f61c5b339c12f5aec4911dd903cc2c86",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/4736668896133120.pdf",
+  "sha256": "608407d60ac531afaf5bed5711c8b78651e0497f3c87b3dcabf45c8d82dd0a64",
+  "pages": 2,
+  "file": "0024.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/4833695495684096.pdf",
+  "sha256": "d68eb487c9b2c9d6ec8499eaebf8cdd931a77a4d830d46f279d522d1aedc296d",
+  "pages": 2,
+  "file": "0025.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/4927662560968704.pdf",
+  "sha256": "b195cc3ad97d753defe0389d529ed1cc798ba743bcbf5e87aa7ee376274ff573",
+  "skip": "open error"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/5177159198507008.pdf",
+  "sha256": "f0d110e67572cc3be55a1aef11f484969a6a1cabd75cabb2fe625a57842ee6e5",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/5317294594523136.pdf",
+  "sha256": "50dc70a42f43a0676f6bb776a0fb4651e5b0149a846475db1289544db3ed47f8",
+  "pages": 1,
+  "file": "0028.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/5452007745323008.pdf",
+  "sha256": "fd95500e37c767c79e7ea82c2bc7b42a024ccc7f7c2acb37857a74ec079ba4e5",
+  "pages": 2,
+  "file": "0029.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/5592736912179200.pdf",
+  "sha256": "b16e93d599cfe1409fe36ba6fdf36eafa04a4773f2db59800a59b69f48dbc563",
+  "pages": 1,
+  "file": "0030.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/5809779695484928.pdf",
+  "sha256": "f9aa195dfe87c5dde89710e962695af872f247cd7ba3ebabe5c64f1c7aed19fb",
+  "skip": "open error"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/5903429863538688.pdf",
+  "sha256": "7ae027bd97daf40553925b38ec1b1f25b349bdded27d99925bf7f844314b4ba0",
+  "pages": 1,
+  "file": "0032.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/5914823472250880.pdf",
+  "sha256": "62144e76824f3b99162f68303ca0dce751b3da8461fe4e555880261a175c808c",
+  "skip": "open error"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/6013812888633344.pdf",
+  "sha256": "d27e210d1c14bd093ed048c820526a73f4319e3c1335a8954748702d02c5dc0b",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/6085913544818688.pdf",
+  "sha256": "91c46fe061b16b4c055aff84b4c22ba9ddd2fad5c36c6c13f9f3c5fa95963d93",
+  "skip": "open error"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/6400141380878336.pdf",
+  "sha256": "4418f36f97b0e0b07be734bbeee1ef4a7becf20527857d7d0ea2665a35c69ec3",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/from-oss-fuzz/load/6515565732102144.pdf",
+  "sha256": "49fd77a03424107c138743923645e77e406ec1ccfb8f2303a1513b58ddacc537",
+  "pages": 2,
+  "file": "0037.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/hello_structure.pdf",
+  "sha256": "949dccc013e2cc2f44e515225ace59bd5e4aa53ee38db1297094e7640d6e4f2a",
+  "pages": 2,
+  "file": "0038.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/image_structure.pdf",
+  "sha256": "ce664b97ca3f765ad6a82352c2555cbfcd687d554722341413d633178164fad4",
+  "pages": 1,
+  "file": "0039.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-1054-example.pdf",
+  "sha256": "87c424c0833734a4d2dff996a20b686c0cc252f3231fe067fbcffaf2d90723de",
+  "pages": 1,
+  "file": "0040.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-1114-dedupe-chars.pdf",
+  "sha256": "0d94eb9541b68404ce5e3fc524614dc87e6bba470cb3e83bccecaf2f873b8ed5",
+  "pages": 1,
+  "file": "0041.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-1147-example.pdf",
+  "sha256": "39e9d5e5876c0fc833fdc01e84019a0f5d2f74a203cf99070d359ac20603de45",
+  "pages": 1,
+  "file": "0042.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-1181.pdf",
+  "sha256": "5c699a86d22a859da0f3124642ebba8bbc22b648578d94f212d97816fa023eb1",
+  "pages": 2,
+  "file": "0043.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-1279-example.pdf",
+  "sha256": "ebca9104debf6177df939ed8402435f3e9fd12d22b07845b280b4b71a4e80292",
+  "pages": 1,
+  "file": "0044.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-13-151201DSP-Fond-581-90D.pdf",
+  "sha256": "ea25af844e659c5f760de43bff7232272af34a1feec717b43de4a94bee5abb92",
+  "pages": 2,
+  "file": "0045.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-140-example.pdf",
+  "sha256": "0b5accf5702d12b9a58eba9f4d11295c9e268c8c6333b4cd4ac07e46768b023b",
+  "pages": 1,
+  "file": "0046.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-192-example.pdf",
+  "sha256": "705af4b4e52a68d4d574216618a7d037001d9fbd1b7fa5a75aba25c903e230d9",
+  "pages": 1,
+  "file": "0047.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-203-decimalize.pdf",
+  "sha256": "dfd0a34e0509d4d0666ba94810b3b2346180115b9a2fef89f3d700061e1b0746",
+  "pages": 3,
+  "file": "0048.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-297-example.pdf",
+  "sha256": "875bd20fe4074abc91772ae33781ac3de895d7af55826c93d28067e50d23d295",
+  "pages": 1,
+  "file": "0049.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-316-example.pdf",
+  "sha256": "19b0ab7b2e0cddc96c1bfaf96fd928547811d1dd2e451d0410b618308fe986f9",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-33-lorem-ipsum.pdf",
+  "sha256": "951e9ab1d5ec310429f89173357a7c9f84b08153fd7f81b5d060ed2487869f16",
+  "pages": 2,
+  "file": "0051.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-336-example.pdf",
+  "sha256": "59ad0eb8dc9601782a72bc4cabe2390ee2e4eed03d545f874c7425b6d40492cd",
+  "pages": 1,
+  "file": "0052.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-461-example.pdf",
+  "sha256": "34f3fe05d1c8e242f0e2d2204399f46aebcbef630834d544deb4a0d625846d63",
+  "pages": 1,
+  "file": "0053.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-463-example.pdf",
+  "sha256": "7337e4267970818c55692f371d1fbaeb18a6dbc2d2d58739a07df94a4e3b7999",
+  "pages": 3,
+  "file": "0054.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-466-example.pdf",
+  "sha256": "da49286d9f6f985136c6a1788ca4a33f20bbdcbe4ea8153b81bb87841e95cba4",
+  "pages": 1,
+  "file": "0055.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-53-example.pdf",
+  "sha256": "ddddc6f90cdc61457164abf04e36cfda00b16718b534b1069a34e88272ce4b5b",
+  "pages": 5,
+  "file": "0056.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-598-example.pdf",
+  "sha256": "022dc4c57d995bea2317537fd91ca3b08d267f1c20469b9104e3a682e0b7dad8",
+  "pages": 1,
+  "file": "0057.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-67-example.pdf",
+  "sha256": "517c394a000b3dc2c0f3b21198e0fad725ff65cd82c90915bbeca4f60383d176",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-71-duplicate-chars-2.pdf",
+  "sha256": "0acf672dc1143f49baaa12e1e130ca131070b0d54eb487e48b24921d21e53b11",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-71-duplicate-chars.pdf",
+  "sha256": "c0f4504ee7c5f0e98d091db6ff866c8421694baa5f053efa6b82d9e19233e8ca",
+  "pages": 2,
+  "file": "0060.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-842-example.pdf",
+  "sha256": "1c49e633f46097016b41113160de375ae7367d607706b3a042580baed90defeb",
+  "pages": 1,
+  "file": "0061.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-848.pdf",
+  "sha256": "7ac8ec08037168a6c55e770e577341483b6bff4de604c3410857248ae9f371c6",
+  "pages": 8,
+  "file": "0062.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-90-example.pdf",
+  "sha256": "9ed459c53bdd5ae91a08b3bacc5d93f3944dfddac9b6a140a4ea6b5e6eea2a61",
+  "pages": 1,
+  "file": "0063.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-905.pdf",
+  "sha256": "26bf4eadb94944ec61fb7c3120f190db74b7a067bbeb9489ea02a2b11f228a55",
+  "pages": 1,
+  "file": "0064.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-912.pdf",
+  "sha256": "317f8e045ec0a67a272bcfd0d38e33f6aaf1110d0a57a26faa739dbdc4bc09bb",
+  "pages": 2,
+  "file": "0065.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-982-example.pdf",
+  "sha256": "c18ea7dc2e8d075f22ca0030e83000adc05cd4f75218c1d774564aa91b5edd94",
+  "pages": 8,
+  "file": "0066.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/issue-987-test.pdf",
+  "sha256": "353c84f0bdd88d17f04b87896e02bc0a54ad169da56b8ecf1aeacab9a75213bc",
+  "pages": 1,
+  "file": "0067.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/la-precinct-bulletin-2014-p1.pdf",
+  "sha256": "a87eb3ca32462296ad07e6c62ab05c85527a5d7daca6f33d531eb4ae3f263b95",
+  "pages": 1,
+  "file": "0068.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/line-char-render-example.pdf",
+  "sha256": "10ceede5e884a1566d96ab888bc378576167292cae53d72498a6b89388107fdf",
+  "pages": 1,
+  "file": "0069.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/malformed-from-issue-932.pdf",
+  "sha256": "471f16c8716a7fa8cda228ad293a4df97fe16f184ff3d952f26fc9e38a348ff3",
+  "pages": 1,
+  "file": "0070.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/mcid_example.pdf",
+  "sha256": "46ffbb251fbefd6f0b0e7410f504a3b0370f7f5c98f374b10cd1907fb400ee65",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/nics-background-checks-2015-11-rotated.pdf",
+  "sha256": "3820767f7b9c8a80d20916daa8664afee49421c4bc6d6efb70bb21ae5f9a7195",
+  "pages": 1,
+  "file": "0072.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/nics-background-checks-2015-11.pdf",
+  "sha256": "4f0ae6e017b0e97de211da8fd97316e55bd927af5740d6ce95e1b7b1539f9407",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/page-boxes-example.pdf",
+  "sha256": "e0be9f61f14ec31f14d77fa0db26c1013eed67b662d8fdd4aa77fd4226cebb5f",
+  "pages": 1,
+  "file": "0074.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/password-example.pdf",
+  "sha256": "76593a57d9787a86050815e830a4c69425f5c95017fdb6f509074658932056e2",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/pdf_structure.pdf",
+  "sha256": "247db629cecbb2d6c58eaac7531dfb82125608881c6433e620689c807900c64c",
+  "pages": 1,
+  "file": "0076.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/pdffill-demo.pdf",
+  "sha256": "2594a5364ea598047a7389b4f35a5e0908c973c7aa4bc6d8c5e8fb34baaba426",
+  "pages": 7,
+  "file": "0077.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/pr-136-example.pdf",
+  "sha256": "bd7d7a3c3114e0c809d275227439e4997578a7fa3de57b5110a594172320cb74",
+  "pages": 6,
+  "file": "0078.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/pr-138-example.pdf",
+  "sha256": "20bd9ee89a10cc92f679085a0d6cab85baa05ca3f781543f23f19d1e5ea7409f",
+  "pages": 2,
+  "file": "0079.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/pr-88-example.pdf",
+  "sha256": "70840f0da97cffe9b833780f4bb192e4455d0d086291cf60f35b37bb2b35d84f",
+  "pages": 1,
+  "file": "0080.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/scotus-transcript-p1.pdf",
+  "sha256": "c63508c7b195e6b6c398311fb1f3a36de31f604e3ae94b486a6776f1f144b379",
+  "pages": 1,
+  "file": "0081.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/senate-expenditures.pdf",
+  "sha256": "16921f0fc9b2c6039b23b694e0317917118ad7dd2b3a95a88518b7e144df527c",
+  "pages": 1,
+  "file": "0082.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/table-curves-example.pdf",
+  "sha256": "d68dce5cfaae86c5282b50603d60bc2601af23ecfd26245a9966382b5d3fdb70",
+  "pages": 1,
+  "file": "0083.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/test-punkt.pdf",
+  "sha256": "576e8eef9551291538bf96323776c39fc1a0f15acafb488ec90bf514cf148089",
+  "pages": 4,
+  "file": "0084.pdf"
+ },
+ {
+  "source": "jsvine/pdfplumber-stable/tests/pdfs/word365_structure.pdf",
+  "sha256": "3301c8da647514abf8fa145470bd0367daa3d8b0a1e7281f1c6850b50889ee53",
+  "pages": 1,
+  "file": "0085.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/acroform/AcroForm_TEST.pdf",
+  "sha256": "58046eecc5be9eb10c74c840b2e380ba987e173d96962654d89108325c7943e6",
+  "pages": 1,
+  "file": "0086.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/acroform/AcroForm_TEST_compiled.pdf",
+  "sha256": "b240bcd6f66a540c29e8ab89c64b014ef3bc73102356c9f921a49727dac0f002",
+  "pages": 1,
+  "file": "0087.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/2b.pdf",
+  "sha256": "7e003e4e46a9c26149f42575418ef442909dfcc965674ab1e01cb40056891a2e",
+  "pages": 1,
+  "file": "0088.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-00352-asw-oct96-p41.pdf",
+  "sha256": "4a73f2d26fa6e7573435c010ddffb9be54eb944f13b8a37ec78e5b0e20026f13",
+  "pages": 1,
+  "file": "0089.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-00352-hash-twos-complement.pdf",
+  "sha256": "b4d7986de51e5e9169b75510c457063274ee0144b9747fe8d32792e1ebbd80d1",
+  "pages": 2,
+  "file": "0090.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-00369-excel.pdf",
+  "sha256": "39ab39d1017db1879c358c45eda293a73ca0cc03001f331e3ba72b61fb72a9fb",
+  "pages": 1,
+  "file": "0091.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-1008-inline-ascii85.pdf",
+  "sha256": "d21c9a32beb1c9931d804cf16b908cd646c5bdb063c9dc292c8ba0bb1ba96f34",
+  "pages": 1,
+  "file": "0092.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-1057-tiff-predictor.pdf",
+  "sha256": "7f587b5a6b919735b9c43327d06431b13103619a3ddc833b3d732e5cbaf4a2a9",
+  "pages": 1,
+  "file": "0093.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-1059-cmap-decode.pdf",
+  "sha256": "2b30bc0a8fc3efc755e166c0b537f2112bafc3e453254b7ce7d1b93e82c04b6e",
+  "pages": 1,
+  "file": "0094.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-1061-colour-space-stack.pdf",
+  "sha256": "a14519c5f30dc5cfad209abc8eda66fd39690056646266bf986916ed4a8e5ffb",
+  "pages": 12,
+  "file": "0095.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-1062-filters.pdf",
+  "sha256": "c424fc5e2172aa49906756c5649c7bc1c995fcf04b34a4b8da9754ba2ce7202a",
+  "pages": 2,
+  "file": "0096.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-1082-annotations.pdf",
+  "sha256": "ad2a4eee7b71d554f37b4e37f2447e106f0751b70b673bc0ab7c46c851d451b9",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-1113-evil-xobjects.pdf",
+  "sha256": "0f1a00f85f3949dfbec0b43347594f21728ce5d918329e9dc9315e39220b5d15",
+  "pages": 1,
+  "file": "0098.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-1249-evil-xrefs.pdf",
+  "sha256": "3f211295814674791fbbb34babb28bf0a44eeb5c70bc4186337f569de187ebe0",
+  "skip": "open error"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-449-horizontal.pdf",
+  "sha256": "51d417f5d119d50fc4798b860595402043bf505c1bd398f1e341d35073efed93",
+  "pages": 1,
+  "file": "0100.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-449-vertical.pdf",
+  "sha256": "367162446c632943a339c5ec4c4c4d8c424ddf3ba020a239188f746b58db9b30",
+  "pages": 1,
+  "file": "0101.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-598-cmap-other-fonts.pdf",
+  "sha256": "8f8fa8089a6a244acf5e562198ce9cbef22a2287f7600242413baae5792722dd",
+  "pages": 1,
+  "file": "0102.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-625-identity-cmap.pdf",
+  "sha256": "e891a2bd07b176e75acec752288ab38f8a5064fde2688c14c45ca538b856ff2e",
+  "pages": 2,
+  "file": "0103.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-791-non-unicode-cmap.pdf",
+  "sha256": "d86d0142146ff213991a70e30de6ff68dfdc800a44378f6ff6e707f05cf2aa45",
+  "pages": 1,
+  "file": "0104.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue-886-xref-stream-widths.pdf",
+  "sha256": "d2e43b37c61f788cc514b190d0132588d82b17b472a07c28eca00ccae18da384",
+  "pages": 1,
+  "file": "0105.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue_1165_linewidth.pdf",
+  "sha256": "c3eae540bb40f273017b76b6c39cbdeabe6b156a8c569e7591404da9525e63e6",
+  "pages": 1,
+  "file": "0106.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue_495_pdfobjref.pdf",
+  "sha256": "9a7f1ea82ae57c22af6719ccea41cdecc86fbc7fcdeb3f71ee5eab4f01209a3e",
+  "pages": 1,
+  "file": "0107.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue_566_test_1.pdf",
+  "sha256": "6fe182da68075fd3163db80580a2fcba902d7f23dc9a793e0f0d02115f5a13cc",
+  "pages": 1,
+  "file": "0108.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/issue_566_test_2.pdf",
+  "sha256": "2dea2d6ca42c1cdb5177d1e09a3d1ce45f2e3c344484d6aa52d5d7ed6a877816",
+  "pages": 1,
+  "file": "0109.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/matplotlib.pdf",
+  "sha256": "be3ce724d545b09dc2f3f794601c9c997e2b1d4ed0fe787c03b575aea110a34a",
+  "pages": 1,
+  "file": "0110.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/pagelabels.pdf",
+  "sha256": "a2849cc2182710cfbf36220477a67a24392f6182679ac471d4168bd4dd955bf3",
+  "pages": 5,
+  "file": "0111.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/pdf-with-jbig2.pdf",
+  "sha256": "3836f0fd40b139800e251a01905d7e06233016dfd144fa1774dcbdca4031047b",
+  "pages": 1,
+  "file": "0112.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/contrib/pr-00530-ml-lines.pdf",
+  "sha256": "7a6be5022b4c96eb2ee98ec1b694a541cd3f1e08a044b6e641a653abf6dbc5cb",
+  "pages": 1,
+  "file": "0113.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/encryption/aes-128-m.pdf",
+  "sha256": "2952b722944a30013062fb00053115d266c4bff5399416af18d0ba630b3c871d",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/encryption/aes-128.pdf",
+  "sha256": "b11374d45b34a95229a9f2203efe7e493ff8e7be47a57f882998822f852f0c0f",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/encryption/aes-256-m.pdf",
+  "sha256": "30ffb86f2070881375b44caf4ea6ece5f8c3b20fc162fdcf7cea910fbcde50b6",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/encryption/aes-256-r6.pdf",
+  "sha256": "eda8c19fae7b63e715f0936d0359b698bc81ab69107e159507842f08dce8b69a",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/encryption/aes-256.pdf",
+  "sha256": "9509360b4aba2183add83cd534dee9fd44c7a8c9afb06c3b90415b782779c675",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/encryption/base.pdf",
+  "sha256": "d6bb4f3546a0ee39b51f62c3c7d843a140dcc87fc45968c0c5667db22cb9d8cc",
+  "pages": 1,
+  "file": "0119.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/encryption/encrypted_doc_no_id.pdf",
+  "sha256": "338dc8e82430d3fe7927d529d389969beff69323a402a080fa81ddd3ce678eee",
+  "pages": 3,
+  "file": "0120.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/encryption/rc4-128.pdf",
+  "sha256": "046800ddf3f18c7e11ccd6a19b17616bf8d8c6531b61eb8d5c58277d64f35a16",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/encryption/rc4-40.pdf",
+  "sha256": "7ec0624f317bf95a254f7fc757c0cc7f2abeece0e6e8f27f24b59305c778ebe8",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/font-size-test.pdf",
+  "sha256": "71263e0dc1652e4949c5629c23320a4054b2be53bed10289e6f1f16e4ee22e68",
+  "pages": 3,
+  "file": "0123.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/jo.pdf",
+  "sha256": "cd5590bf3f86df1addf0bc773b5ffe6734a353b16cb293c9c82bd1c001c2839c",
+  "pages": 1,
+  "file": "0124.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/nonfree/175.pdf",
+  "sha256": "5492c01fd472a7b5b35fb03bc20b2afeb136722193e1c78fbceb84f0c84f5643",
+  "pages": 2,
+  "file": "0125.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/nonfree/cmp_itext_logo.pdf",
+  "sha256": "5551b0710b9cb1f2ff47dc314cf67fac935be7ebd64af61da409f65a663980cd",
+  "pages": 1,
+  "file": "0126.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/nonfree/dmca.pdf",
+  "sha256": "931f4374c255bcf28690c0567ba7be8e53513bce682e3db8086a831b92fcdfb6",
+  "pages": 18,
+  "file": "0127.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/nonfree/f1040nr.pdf",
+  "sha256": "050f06eeea8accf41ecfba6fef8dc1cc6761113c3525093be056df95ef1df339",
+  "pages": 5,
+  "file": "0128.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/nonfree/i1040nr.pdf",
+  "sha256": "70779fca174e962447c80419434f3eecbd55f95d2dd5979aa3f0c9ffb811f391",
+  "pages": 50,
+  "file": "0129.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/nonfree/kampo.pdf",
+  "sha256": "7c2dcadaa18195e631e1eb3d6994f9714c79852168516524b61ee33b7b34d0b3",
+  "pages": 1,
+  "file": "0130.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/nonfree/naacl06-shinyama.pdf",
+  "sha256": "dba819e283771c323a116b940c0c511d50efcdafb20d7740b88b84568377bf32",
+  "pages": 8,
+  "file": "0131.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/nonfree/nlp2004slides.pdf",
+  "sha256": "dbba96ee2a04332d5caaf09664286a23f71e43d367b7c8638d5dc456682417d4",
+  "pages": 31,
+  "file": "0132.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/sampleOneByteIdentityEncode.pdf",
+  "sha256": "5e3ac2ec1ac9f7441b64384857a5e42161d80e5a5236d56a6c429f7b444ea9a2",
+  "pages": 1,
+  "file": "0133.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/scancode/patchelf.pdf",
+  "sha256": "38d44f66e92eef7f593cd3d0b77a69b32813c13b436a2c0ccc2f22c1b6b13785",
+  "pages": 1,
+  "file": "0134.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/simple1.pdf",
+  "sha256": "a21f0df056bbd133cbf987859d9934c6b37ec8c0cd484f93dd233e012e4ca320",
+  "pages": 1,
+  "file": "0135.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/simple2.pdf",
+  "sha256": "dfd271205e2be7421d265ef7974b54ac3bb4aeb9e040c0d644220bb3c7dedcd3",
+  "pages": 1,
+  "file": "0136.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/simple3.pdf",
+  "sha256": "1a86f259208896a670930e65a01636b3c628619309d37a0f7f3ad1aa3417ded0",
+  "pages": 1,
+  "file": "0137.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/simple4.pdf",
+  "sha256": "136c8a6a67c4a9b079b0c7acbe2065c3a23a9b041c3f0679a960c0d6ced79cba",
+  "pages": 1,
+  "file": "0138.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/simple5.pdf",
+  "sha256": "066631e49a24166fce7f11c54f63873152ef2db19cc0afff8dc2bd00d77abbe5",
+  "pages": 1,
+  "file": "0139.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/test_pattern_colors.pdf",
+  "sha256": "b6647a383dd97ca0062fb54a01e3d400010a6d3c6726f99d7d7e64365c29e2fa",
+  "pages": 2,
+  "file": "0140.pdf"
+ },
+ {
+  "source": "pdfminer/pdfminer.six-master/samples/zen_of_python_corrupted.pdf",
+  "sha256": "89033fc982a60bfe5bffa5f0d60ef7c0f5b545d79a8eafde2c100535eaa434f1",
+  "pages": 1,
+  "file": "0141.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/001-trivial/minimal-document.pdf",
+  "sha256": "f723638db6e763cf4ccadad38a3d38a02d9ecab95dab1f0bbf00e801991b5f92",
+  "pages": 1,
+  "file": "0142.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/002-trivial-libre-office-writer/002-trivial-libre-office-writer.pdf",
+  "sha256": "fc67ce4f76ffb44e818ebe4f673dbeb6002ad93a59f3856ff14fb1d3625f10a5",
+  "pages": 1,
+  "file": "0143.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/003-pdflatex-image/pdflatex-image.pdf",
+  "sha256": "64c5bc35008015936ef3ff60f6ad268a713b5271727b72ef308f87b9b495646f",
+  "pages": 1,
+  "file": "0144.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/004-pdflatex-4-pages/pdflatex-4-pages.pdf",
+  "sha256": "f17a09190ad8a04964d78115d8ba7fc7a298557274fa14932ba58612342b7dec",
+  "pages": 4,
+  "file": "0145.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/005-libreoffice-writer-password/libreoffice-writer-password.pdf",
+  "sha256": "3e333bff0196d0c5320f40cdd1b7a3abd21b316de79de3c0f9083accdaef9358",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "py-pdf/sample-files-main/006-pdflatex-outline/pdflatex-outline.pdf",
+  "sha256": "17b5a4dac75613b82749c7538fc93991a385a5d419cc9832fdba24c1726a031a",
+  "pages": 4,
+  "file": "0147.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/007-imagemagick-images/imagemagick-ASCII85Decode.pdf",
+  "sha256": "99c687865a8c81b11fe2b6be84b4aaf47bf785556d07274debf9bc1e0807ed2f",
+  "pages": 1,
+  "file": "0148.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/007-imagemagick-images/imagemagick-CCITTFaxDecode.pdf",
+  "sha256": "cf6f94b533dc28974961fd62a67ebfc722224a0be8a4f0c4c91b26a522d5f70d",
+  "pages": 1,
+  "file": "0149.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/007-imagemagick-images/imagemagick-images.pdf",
+  "sha256": "0f2076573bfed1107300a2383b88bbbbc2b85a57f06b3ff478a0faa7ded57b4e",
+  "pages": 6,
+  "file": "0150.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/007-imagemagick-images/imagemagick-lzw.pdf",
+  "sha256": "ee7ce5f301920761371b0a2537634c39b9a8cd2ab578dee4c17056da297628d8",
+  "pages": 1,
+  "file": "0151.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/008-reportlab-inline-image/inline-image.pdf",
+  "sha256": "db5c34fea270f38b152d8476e6f3bba855460958e957f69a0542002538cac1c2",
+  "pages": 1,
+  "file": "0152.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/009-pdflatex-geotopo/GeoTopo-komprimiert.pdf",
+  "sha256": "20430e92d42bc06c606f5889d9832c8e5c4dde17f8333f99fbcba96b3a0cba14",
+  "pages": 117,
+  "file": "0153.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/009-pdflatex-geotopo/GeoTopo.pdf",
+  "sha256": "a0b9242aef9b5a2c4850160cc9aaf64f5c7b8be705d6872ae28aebf5ab512540",
+  "pages": 117,
+  "file": "0154.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/010-pdflatex-forms/pdflatex-forms.pdf",
+  "sha256": "fc6265298caafffeee9dd2d7f3ae2e53ab9f61ec0561369429d442f731d339da",
+  "pages": 1,
+  "file": "0155.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/011-google-doc-document/google-doc-document.pdf",
+  "sha256": "69f6b7f493b1bc55d518942976cbeadc4ec0a36f6d8a6dc24feffc516d35b2c9",
+  "pages": 1,
+  "file": "0156.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/012-libreoffice-form/libreoffice-form.pdf",
+  "sha256": "9105eeef8c8cafdb141b7edd768a5e08adffe320d1d4f89e1a7112a2b37d1c57",
+  "pages": 1,
+  "file": "0157.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/013-reportlab-overlay/reportlab-overlay.pdf",
+  "sha256": "fdbdd49a118053577240850826a7eff6ac4ce7288527bf4c483714f0113860ed",
+  "pages": 1,
+  "file": "0158.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/014-outlines/mistitled_outlines_example.pdf",
+  "sha256": "362dc3cc03538e864841a08d2b7365daf926651a2fe2c343669e03c8ac33b1af",
+  "pages": 4,
+  "file": "0159.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/015-arabic/habibi-oneline-cmap.pdf",
+  "sha256": "31b50622a8623723188bbb69385881c70ca8bedaa5099a19392c0d0afcccd8ee",
+  "pages": 1,
+  "file": "0160.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/015-arabic/habibi-rotated.pdf",
+  "sha256": "56329f1e3cff5358f1f2aadcfac03467cce51b36b2e2daab9c14cef26f7ea536",
+  "pages": 4,
+  "file": "0161.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/015-arabic/habibi.pdf",
+  "sha256": "1017c4559eb7d0ccf7d151a3f051c8c1da27a7c1dc8050b2b687e3d3228e1b6f",
+  "pages": 1,
+  "file": "0162.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/016-libre-office-link/libre-office-link.pdf",
+  "sha256": "bc38b458acd125c09fb7603cf0cca5d8737eea9fe353c2aef2c42b3db9cf9076",
+  "pages": 1,
+  "file": "0163.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/017-unreadable-meta-data/unreadablemetadata.pdf",
+  "sha256": "9900c4c7edaa0b950314f33d8946b1247e3eafeea893958be76e62a32e1cd38a",
+  "skip": "locked or no pages"
+ },
+ {
+  "source": "py-pdf/sample-files-main/018-base64-image/base64image.pdf",
+  "sha256": "aaad90df16fce40ec768629d2135479b98f65b39bb27c7f80fb106393187d619",
+  "pages": 1,
+  "file": "0165.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/019-grayscale-image/grayscale-image.pdf",
+  "sha256": "3adfd74b88cebcdd46c83f9b1d86b6995700233126b53e2f1fcacb40eab2dc84",
+  "pages": 1,
+  "file": "0166.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/020-xmp/output_with_metadata_pymupdf.pdf",
+  "sha256": "8e52052b0d7242a6d3df844e0f24ed3c09ca36440761d1b00f85bbabc15f7369",
+  "pages": 1,
+  "file": "0167.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/021-pdfa/crazyones-pdfa.pdf",
+  "sha256": "f05f2738a1fa8c1d2e1147881fe1a62516a7f8caaf784067790731f56df626c4",
+  "pages": 1,
+  "file": "0168.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/022-pdfkit/pdfkit.pdf",
+  "sha256": "8820ba44cd62264fd561e921aacc214cee7ba76723f525d591cdb2104a87f0dd",
+  "pages": 1,
+  "file": "0169.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/023-cmyk-image/cmyk-image.pdf",
+  "sha256": "5a5f76a951e403a5b357992789afc5164fd6c2914583741de7a1dd08ec029ab2",
+  "pages": 1,
+  "file": "0170.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/024-annotations/annotated_pdf.pdf",
+  "sha256": "c327f921abfba23a5c42d5c429ba99ded1cf5511521003aba6d2aff9c940d9cc",
+  "pages": 1,
+  "file": "0171.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/025-attachment/with-attachment.pdf",
+  "sha256": "1c7e5f3bb3bbf9a2424cac84f46b17e5b62af0719d63b445c280c76634b316ba",
+  "pages": 1,
+  "file": "0172.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/026-latex-multicolumn/multicolumn.pdf",
+  "sha256": "bdb495e95b3e1afae95013099dc59b0cea047f1fa70f677ee9cb33f10faa1c6c",
+  "pages": 3,
+  "file": "0173.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/027-cropped-rotated-scaled/cropped-rotated-scaled.pdf",
+  "sha256": "cc195eac510b81123de4f55ac9f8185f2120975a7b75a106460b98615737aacd",
+  "pages": 4,
+  "file": "0174.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/028-image-references-deduplication/wrong-references.pdf",
+  "sha256": "16cb8e10bd59e30b4d350f11d0ed9c7d0bd7e7bb962a46022c89836e2aa44f63",
+  "pages": 3,
+  "file": "0175.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/029-optional-content-groups/ocg_map_test.pdf",
+  "sha256": "0d2b6fbcc9e58bda84d4f910d63499451b1825841572ef35616e24ab27f20182",
+  "pages": 1,
+  "file": "0176.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/030-tagged-pdf/tagged.pdf",
+  "sha256": "20fed4503acd72cc1646b1214f24a6b56b579199eb30e2351e0578c3dc324c79",
+  "pages": 3,
+  "file": "0177.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/031-png-predictors/png-predictors.pdf",
+  "sha256": "26242e3cea1ca7435f698106e22e07b1a65a4b4e40d032be9c2f2a53f8033c69",
+  "pages": 1,
+  "file": "0178.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/032-png-predictors-low-bit-depth/png-predictors-low-bit-depth.pdf",
+  "sha256": "5dacb4b1beba265db831852dd3013ea29b39f04cb1ff6a8810b574692c16ef90",
+  "pages": 3,
+  "file": "0179.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/033-brotli-predictors/brotli-predictors.pdf",
+  "sha256": "919949a45bab0e85849f2dca10ccb36ca7d3b9e6116c95a2ca76597aae2769f4",
+  "pages": 1,
+  "file": "0180.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/034-javascript-clock/javascript-clock.pdf",
+  "sha256": "072281f59d92586a7e708679a1e7d3cde50e20082eaab3c9ce186b7305ed9c60",
+  "pages": 1,
+  "file": "0181.pdf"
+ },
+ {
+  "source": "py-pdf/sample-files-main/035-text-field-appearances/text-field-appearances.pdf",
+  "sha256": "08b5ca35f210ebc381e1cb55bed4e26ecd616d5d7a0069ca1c646af7f62efc6a",
+  "pages": 3,
+  "file": "0182.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/docs/samples/image-no-go.pdf",
+  "sha256": "8f4993417562efe6de2bc3809fe5f7b382269568d5aee74c8022253fa744d864",
+  "pages": 2,
+  "file": "0183.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/docs/samples/mupdf-title.pdf",
+  "sha256": "b6491a8e7b50f4487119913932977547f0d323a800942e132903fe30602f8c4f",
+  "pages": 1,
+  "file": "0184.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/001003ED.pdf",
+  "sha256": "d5362bcb36945c3471a08ae0a5b0e5ce0f62a110a8e54ff3b5dcd203ea808b3d",
+  "pages": 1,
+  "file": "0185.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/1.pdf",
+  "sha256": "74a8f233ca8ad953f954dd38417e6912259efc6b639764c257f49a43d1769033",
+  "pages": 1,
+  "file": "0186.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/2.pdf",
+  "sha256": "4af517af0abd01ef0f85ae9c873aa4d0074af76464ed8dea635295e84eae958f",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/2201.00069.pdf",
+  "sha256": "4f36ac3ca6684b3eb07efbac62b0e37b5b8af64d42e1592b987f1ae7271a79c5",
+  "pages": 1,
+  "file": "0188.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/3.pdf",
+  "sha256": "74a8f233ca8ad953f954dd38417e6912259efc6b639764c257f49a43d1769033",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/4.pdf",
+  "sha256": "496b0851f9fe99ecf172263c5020d523b858b1a7ef82105b140bc44ad55ddcb1",
+  "pages": 1,
+  "file": "0190.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/battery-file-22.pdf",
+  "sha256": "cbf1c7e416d4ad6d9b3638971a615d1176a802c078b47c50dc241557cf1a38f6",
+  "pages": 1,
+  "file": "0191.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/bug1945.pdf",
+  "sha256": "fb431fd9d8c65d48b7c65d18ec11795b5b5416ce880123da0728e16075114d6a",
+  "pages": 15,
+  "file": "0192.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/bug1971.pdf",
+  "sha256": "54c108bc5f3bd030c8c709fc259a2cca34ab1ee56e43c425616928c0fb640dc5",
+  "pages": 1,
+  "file": "0193.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/chinese-tables.pdf",
+  "sha256": "a4fc0ee8f0493ac8deb936e40777663c6e4cfa368244f640822971bccd84cf90",
+  "pages": 1,
+  "file": "0194.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/circular-toc.pdf",
+  "sha256": "991b0cf1d2c5797835dbe6b9846742a9413dd5a83808548c44d539168dbad6ee",
+  "pages": 2,
+  "file": "0195.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/cms-etc-filled.pdf",
+  "sha256": "c09d9b2b905785b1d666551186b85d3e835c9abaf522bec8eb7af37281203870",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/cython.pdf",
+  "sha256": "489c4f18d1cd9302af98ce76ad806c424b878ac4991f02eebd749c571f07c653",
+  "pages": 11,
+  "file": "0197.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/dotted-gridlines.pdf",
+  "sha256": "69346c830df8d5d23fa89c72be83ec6a8d1425d9a74ad70c506c6b5ff434a0f6",
+  "pages": 1,
+  "file": "0198.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/github_sample.pdf",
+  "sha256": "56ce768eb891e564d0335e1ae33ac5539823ec35a0465c16e7a328e567d5e37b",
+  "pages": 1,
+  "file": "0199.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/has-bad-fonts.pdf",
+  "sha256": "758cec2d32cc7d6e37ff30391932cdd097a512ed9d961145d040b28551916e5c",
+  "pages": 1,
+  "file": "0200.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/image-file1.pdf",
+  "sha256": "7cdf0629b63a45c20732183ec5b2e8b79a06b2ab31f88d45b4bed8eef58842f9",
+  "pages": 1,
+  "file": "0201.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/img-regular.pdf",
+  "sha256": "427014add55eb6d826c46c3b3d11555cca1b37623fc36b14a778380f5c161e7f",
+  "pages": 1,
+  "file": "0202.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/img-transparent.pdf",
+  "sha256": "77ea091f2e6ec05ff7c818acd6750d853bbb56f2548e27290784deb625233956",
+  "pages": 1,
+  "file": "0203.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/interfield-calculation.pdf",
+  "sha256": "704d36d833d488c1ab115b0496c448bb65c475a25441530c16877c50615d56b4",
+  "pages": 3,
+  "file": "0204.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/joined.pdf",
+  "sha256": "2580931f83995c4ce56d53da0bb10d9456694e8e86dec810627357d51abe411f",
+  "pages": 50,
+  "file": "0205.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/merge-form1.pdf",
+  "sha256": "770a05af6058028235d825bb4c6e3b7143c8044a9ed049ff8a22308f0bfe5617",
+  "pages": 1,
+  "file": "0206.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/merge-form2.pdf",
+  "sha256": "319b7d2bbe16d58bca18b1548c456e515ad033f5112880c1e59bebc3804ee10a",
+  "pages": 1,
+  "file": "0207.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/mupdf_explored.pdf",
+  "sha256": "fe245cdc12cd42160697cd5573ef38e351480ef315417867ea0a1f51b6c6d112",
+  "pages": 285,
+  "file": "0208.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/quad-calc-0.pdf",
+  "sha256": "609b0fdd6f08a6d81d79a1b437027fc9b3c6e7b153dc89a25e8ae08cca63f492",
+  "pages": 1,
+  "file": "0209.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/shared-text-field.pdf",
+  "sha256": "e6b4758d74c264df2f1c39747d892ea752163f141e083b3236d34d83987c2b58",
+  "pages": 2,
+  "file": "0210.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/small-table.pdf",
+  "sha256": "6ea5c612c354e79e31961d42e13e8ef9180be5a51d7f8a2a212bde39ea3dabcb",
+  "pages": 1,
+  "file": "0211.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/strict-yes-no.pdf",
+  "sha256": "d92c93a764e40721e072592f05eba1232e224a59fb8869d29b9cd9ffe99da097",
+  "pages": 1,
+  "file": "0212.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/symbol-list.pdf",
+  "sha256": "fffa7a46b1789647cd797be308766e16ec117f6d67e15843d987a29897863b47",
+  "pages": 1,
+  "file": "0213.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-2333.pdf",
+  "sha256": "be02de629dd02fc507d186880b53dafc5cfd1c7b844dd7f6ecdb44e9a1dc7925",
+  "pages": 3,
+  "file": "0214.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-2462.pdf",
+  "sha256": "e4347b7e2212f3655b87b1e945ea8b17ed29cc33d851e43b53dc9c6c59fb5ec2",
+  "pages": 1,
+  "file": "0215.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-2812.pdf",
+  "sha256": "4a01f5d688c7bb701e1a3ebbfd9703afad46053de87af9ac9ead334164ef94aa",
+  "pages": 4,
+  "file": "0216.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-3143.pdf",
+  "sha256": "253a5b521ecb1ab3bb47d2fe60e7a27b5b552b170bd9e9027e39c082526c0f0a",
+  "pages": 1,
+  "file": "0217.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-3150.pdf",
+  "sha256": "199342658bf5115d1b91971eaa8ea71da54e0e71b00a50ad51b2d90036f42057",
+  "pages": 4,
+  "file": "0218.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-3207.pdf",
+  "sha256": "615c1b9859086a6fbaf4679fc840be5de1fdaaae8a5fcfe8b6e8dfed8ab5603b",
+  "pages": 1,
+  "file": "0219.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-3591.pdf",
+  "sha256": "5debad2abdad8ee640eb9386fa82ccd1ab4051c3dc626ba9655df17f1182b007",
+  "pages": 1,
+  "file": "0220.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-3820.pdf",
+  "sha256": "86f1e02c48c7adc4fd38a248f0235796e923bd14b7c5e4138d73929fb4fc7180",
+  "pages": 155,
+  "file": "0221.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-4000-links.pdf",
+  "sha256": "67ece2f90b2f18da633080f43f7f91d32a182d1c96f80d633030fe187c9b299d",
+  "pages": 1,
+  "file": "0222.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-4055.pdf",
+  "sha256": "9382004462267330c0259946f2ee1bebb445a71314d21cd9127040d11f87ef8e",
+  "pages": 1,
+  "file": "0223.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-4503.pdf",
+  "sha256": "9619f79f93d61df169a612820ff66251045f1d4ab6b67590975682cb0712ca76",
+  "pages": 1,
+  "file": "0224.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-707448.pdf",
+  "sha256": "55501642e23cf044d307b9b3d4841dc0b709bbd6e2e8db2f136093dd3fbec59f",
+  "pages": 1,
+  "file": "0225.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-707673.pdf",
+  "sha256": "ee9ddf54cdd2144a5a939c6d882f7e7a19ad271f271641e374535e708d62ba47",
+  "pages": 1,
+  "file": "0226.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-E+A.pdf",
+  "sha256": "f0edb6266a1cbe255f54b0ecf778612b8a43d05e047f2f37a3b4afb7ccdf5dbe",
+  "pages": 1,
+  "file": "0227.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-linebreaks.pdf",
+  "sha256": "ab595de17cbecb84d8110568039392747b29888d15c68545fd786c4823f064ad",
+  "pages": 1,
+  "file": "0228.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-rewrite-images.pdf",
+  "sha256": "81fd755c5189f37a2104b1c94cae11b0232d676ab7dc17e40d5e9da351bd6736",
+  "pages": 1,
+  "file": "0229.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test-styled-table.pdf",
+  "sha256": "571e66e891a1d096031c70d0ced98fd612178d1db2f66185417a6d995e2fb8d3",
+  "pages": 1,
+  "file": "0230.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test2093.pdf",
+  "sha256": "6bb09922bb8258ee0decb09cf9d06acf95580eb6138681d3d8085c5f71307674",
+  "pages": 1,
+  "file": "0231.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test2182.pdf",
+  "sha256": "12eccc32442ad0cc1e7cd214300c42f2e6c2ef99d15bf16a45fc3d11b8d6e8ba",
+  "pages": 1,
+  "file": "0232.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test2238.pdf",
+  "sha256": "3fa803be2eedfc3e681f84428fffab8bae952f0284c75388348a50fa176a7b11",
+  "pages": 1,
+  "file": "0233.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_1645_expected-after-1.27.0.pdf",
+  "sha256": "28b996db382b760ff31c5890276ada08ae7a7fbd5ee279f4fd1dc8e7be959920",
+  "pages": 1,
+  "file": "0234.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_1645_expected.pdf",
+  "sha256": "c8ffde614c4b281b437697f7cfe4744906ac232fa87e663fa84d380224c8a226",
+  "pages": 1,
+  "file": "0235.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_1824.pdf",
+  "sha256": "756703a2e2d5b7c06b9381a6e2d56d56c50a346d9dfdc10dc9b9b2577415e213",
+  "pages": 1,
+  "file": "0236.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2108.pdf",
+  "sha256": "fc144c8663a27db30150dc2c7d1d52d64c46215253c2082265b718eca1cedb9c",
+  "pages": 1,
+  "file": "0237.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2270.pdf",
+  "sha256": "22b8ac198b31129e66524ddfef0e55fb37f044f89aa9b348a11e6adf8f173382",
+  "pages": 1,
+  "file": "0238.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2533.pdf",
+  "sha256": "a4fc0ee8f0493ac8deb936e40777663c6e4cfa368244f640822971bccd84cf90",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2548.pdf",
+  "sha256": "92bdc8b78b44b161fbcd322a0e87f67ea0af582df4b78d75f408b10520325c90",
+  "pages": 15,
+  "file": "0240.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2553-2.pdf",
+  "sha256": "f68d21a511b874977154467a463116ddc1ec95f4620542d8a92ac599d8e492cc",
+  "pages": 1,
+  "file": "0241.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2553.pdf",
+  "sha256": "0ee2ab92401d6f47c6321a70b900b70c612487df525cb26225f48dea435e5484",
+  "pages": 1,
+  "file": "0242.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2596.pdf",
+  "sha256": "051ae50841fed06188799a039afead9fe9bc6885708d23d8ceff2afbaf638989",
+  "pages": 1,
+  "file": "0243.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2634.pdf",
+  "sha256": "919ddae10995c0b7e9c6e198593d25f9875d43580ca1c5558b24a5741291132f",
+  "pages": 10,
+  "file": "0244.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2635.pdf",
+  "sha256": "faa761ae813cd1ad7eb01f380f62411691f4fb7c3f6ebe87250ab5a866907f67",
+  "pages": 2,
+  "file": "0245.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2645_1.pdf",
+  "sha256": "d5b7fed2b05130fe7f2122cf2e6436d3e5c3819851bf7dcfb3b4a1223c128a6f",
+  "pages": 1,
+  "file": "0246.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2645_2.pdf",
+  "sha256": "ed31e7d6044b0b16f2dc409accc872864430cc01ae30988ce0f826004695cdfe",
+  "pages": 1,
+  "file": "0247.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2645_3.pdf",
+  "sha256": "2eb531e377682f3c2d9685809b3115cf6af906b9b93d7538d413364b31855542",
+  "pages": 1,
+  "file": "0248.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2710.pdf",
+  "sha256": "876515090894be17a299a1f034deecb188e2e0d8a34a329a1d64f8f74dbbe6c2",
+  "pages": 1,
+  "file": "0249.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2730.pdf",
+  "sha256": "c96e7aaba3d357bac9284beed833ecc96edcaf5a6c50416ec3e3c5aa42cf9e7f",
+  "pages": 1,
+  "file": "0250.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2742.pdf",
+  "sha256": "7f60655f1558cc83a77ccf8dff94b27ec07a967895f0d6218778a9d779468161",
+  "pages": 16,
+  "file": "0251.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2788.pdf",
+  "sha256": "dd393c0fbff54898b2f9a15359f1477e0286c0a385841a94500fdde0b89fb2b3",
+  "pages": 2,
+  "file": "0252.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2791_content.pdf",
+  "sha256": "6c9f5ad403f619e3473e551d24c92536a481a3d956b3721c0684d35a45833351",
+  "pages": 6,
+  "file": "0253.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2791_coverpage.pdf",
+  "sha256": "1a540605415937a3e0733fe4098b1dba135b73241b6d04aab99dd42383396eb8",
+  "pages": 1,
+  "file": "0254.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2861.pdf",
+  "sha256": "c396d55a05e45203054d821a94c8e00107635acc304f9171083315e50281d520",
+  "pages": 5,
+  "file": "0255.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2871.pdf",
+  "sha256": "5ab010f83bb507080ebe023dd261ab1eb74b2c900eaedc2504aac3b33c4bb47c",
+  "pages": 27,
+  "file": "0256.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2885.pdf",
+  "sha256": "f49ec08d86ca4891038cae9050ffd11d49662ba9e89848107cc8a654f650d7f7",
+  "pages": 1,
+  "file": "0257.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2904.pdf",
+  "sha256": "2d2e2b9ec742d559fdd8129a06985f2ffa6115d68ef5df6e8648ccea94245bd8",
+  "pages": 7,
+  "file": "0258.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2907.pdf",
+  "sha256": "86b8ee123d72e9f2d3f10b686d17436dd33c1c5e589ebfab48e69bd886c33b00",
+  "pages": 1,
+  "file": "0259.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2954.pdf",
+  "sha256": "7d5f7a8018a5a7f396e41526727a1336cda8f19e555eff92d22a5663048c0800",
+  "pages": 1,
+  "file": "0260.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2957_1.pdf",
+  "sha256": "171ea50f60f61b9cab8514eff065996fc20a9702f13b7011c40d251288a74fe8",
+  "pages": 1,
+  "file": "0261.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2957_2.pdf",
+  "sha256": "3dd4bfe724eb985992cda035de3a3e62e550ef6836563f2396d9ca6a03ca4702",
+  "pages": 1,
+  "file": "0262.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2969.pdf",
+  "sha256": "561425239631ba828abf3c88ff4246521f4b63e782379f345e0e10229d540681",
+  "pages": 1,
+  "file": "0263.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_2979.pdf",
+  "sha256": "7c794b820fa97ce3f3e26f9f6e08639eca8514d4b2a8f77eac1104ec05295d32",
+  "pages": 2,
+  "file": "0264.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3058.pdf",
+  "sha256": "dcca02f4828d633fdcc0624f2261afb903c100838c186032d4aec40f028c8eb1",
+  "pages": 1,
+  "file": "0265.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3062.pdf",
+  "sha256": "e313583f1385b28c7d1992438046e0e8df726b4084603c990ca73067241eed25",
+  "pages": 1,
+  "file": "0266.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3070.pdf",
+  "sha256": "4615d1813f0ac3a9c6a383b0eb1e19874e80f34bd91696ab9f7a14cc557e749b",
+  "pages": 1,
+  "file": "0267.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3072.pdf",
+  "sha256": "86772e0410f5fe3f262fda8b9f6841bddacd75ddceace8fd8d63ae4167f44574",
+  "pages": 2,
+  "file": "0268.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3087.pdf",
+  "sha256": "2d498daf87e36eb60f2a1181c789f1c1d85e538f1565e74fd80e4b7d5c28eaaa",
+  "pages": 1,
+  "file": "0269.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3179.pdf",
+  "sha256": "ba357a40bb5fb7c3b32dd3bb3d033853b4bf258ff0cb41ee2d65be442cc7e478",
+  "pages": 1,
+  "file": "0270.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3186.pdf",
+  "sha256": "e13c0a101e425617a50b30ef24532c82429bbac751283b1cc0ab397506ce69ae",
+  "pages": 9,
+  "file": "0271.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3197.pdf",
+  "sha256": "aef41038647fe2ba060a85dafa94e84c5a59fc7c925566df4fe27424fa0a1c28",
+  "pages": 2,
+  "file": "0272.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3357.pdf",
+  "sha256": "dc86715dccc58c2ec8af4b692883a59e9274f8861d018fdf2312a1050c3e39bc",
+  "pages": 2,
+  "file": "0273.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3362.pdf",
+  "sha256": "b65b619c195ca6707b916e466bf5352af0352ea1ebd31f685c3bf22b8225e328",
+  "pages": 1,
+  "file": "0274.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3376.pdf",
+  "sha256": "b171f55aa584f5db747f27ea694eb1e75bf06b7494990ddb7e82d7008288a2bf",
+  "pages": 1,
+  "file": "0275.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3448.pdf",
+  "sha256": "306789dd41b11c0397f5aaacf115d942a4e4ebdbfefd66b2821ea0dc783b0775",
+  "pages": 1,
+  "file": "0276.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3450.pdf",
+  "sha256": "b25ca9512ae337c45c3abbd7ce722b298a06cb2ccc747dd742e52da80d496f23",
+  "pages": 1,
+  "file": "0277.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3478.pdf",
+  "sha256": "fc7691ac73c13957412426398fba9bc4e588c1401c981562ca22942aae12074e",
+  "pages": 11,
+  "file": "0278.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3569.pdf",
+  "sha256": "86c7892bd15840a32c0df905b06563d03235bba09ea5b3e9ef3ad2864fcc78f5",
+  "pages": 1,
+  "file": "0279.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3594.pdf",
+  "sha256": "07ef245377a4e02ef49cf5a17cee03f93b79b20fb720482432216caa94047669",
+  "pages": 82,
+  "file": "0280.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3624.pdf",
+  "sha256": "c994d529c886c68f059285120eeb80d3999fd89e5c6ec06ed5c0b0073f2df6b4",
+  "pages": 1,
+  "file": "0281.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3650.pdf",
+  "sha256": "5a4d5e8822566901c8d404e4135170e1186cec06e8808f4fe28512be6add4692",
+  "pages": 1,
+  "file": "0282.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3677.pdf",
+  "sha256": "17d36e48e10b4d7da13cb232f1965098890e3da9baa8f206cd7cf26f7dd0006a",
+  "pages": 1,
+  "file": "0283.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3705.pdf",
+  "sha256": "b8757d9afa5c1d123463ebc9e1c3675e2af9966d5d2b402bd671580e0f99364c",
+  "pages": 33,
+  "file": "0284.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3725.pdf",
+  "sha256": "c882b29b3a53db41bec0551f54870b5afb3e7a221a3d8cae62d98dede4166975",
+  "pages": 1,
+  "file": "0285.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3727.pdf",
+  "sha256": "7dd8613d5c7c4b8538b67c3f6ffcfc90f18187c220eb4c4fa0b2b85c1424609a",
+  "pages": 2,
+  "file": "0286.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3780.pdf",
+  "sha256": "a1e8114a8f39bef612dcd79eacab127262d3ca4f6c41693e20b0f0eb449eb922",
+  "pages": 5,
+  "file": "0287.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3789.pdf",
+  "sha256": "dd323871ff2a70bafbbb922a56caea9a73ae4ba8a57f58f3e9862c6ad06516a5",
+  "pages": 337,
+  "file": "0288.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3806.pdf",
+  "sha256": "60d588f27cb1000d9c2cbb4ddc5417875d4ee411c4e32f1a6b7783f5aadf69b5",
+  "pages": 1,
+  "file": "0289.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3842.pdf",
+  "sha256": "ccc9f0d80145c1e380fdf3f3394257545e0876b1b72379c826af091d2facf43a",
+  "pages": 34,
+  "file": "0290.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3848.pdf",
+  "sha256": "207635c97cd795d419a9e7ef9487902f68a3af3459d29f877b79d4fae3fedd7f",
+  "pages": 4,
+  "file": "0291.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3854.pdf",
+  "sha256": "ea8bb332a8a7d468b4bc3e6f96fcccd2b85b8f8f794df60ae2f51c3b5024c917",
+  "pages": 1,
+  "file": "0292.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3863.pdf",
+  "sha256": "6f8c3cbd5291143916394253c49234b972c74f3f5aa1ea3df7f289346f332a8b",
+  "pages": 8,
+  "file": "0293.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3886.pdf",
+  "sha256": "1389deb46a7356696a8fe847b39859d2f1fcef37c3eedaa368a21d8e25a20922",
+  "pages": 1,
+  "file": "0294.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3887.pdf",
+  "sha256": "68e911d34e7413c1fb956e634abab925a2b76ce73f420cd425568aed019e64d1",
+  "pages": 1,
+  "file": "0295.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3933.pdf",
+  "sha256": "d4d07603878e345034a0126a8c3f7af7edea69a8ea1141efc494f364393c80b1",
+  "pages": 1,
+  "file": "0296.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3950.pdf",
+  "sha256": "41a84946e73465420b8ed31a32ad95cc752c978b1e22c04b2a1736908759c7d5",
+  "pages": 1,
+  "file": "0297.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_3994.pdf",
+  "sha256": "1614007999740f1ca92c74153d50db7e3866d7cc3778d3200703e8f6f52e97c6",
+  "pages": 1,
+  "file": "0298.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4004.pdf",
+  "sha256": "d823c581b26312525b3aa9c9812f5752bae803f545bf4b77913ef31a9e02cc86",
+  "pages": 1,
+  "file": "0299.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4017.pdf",
+  "sha256": "69edaad1740229c7c3fdae7dcaa2cbd150a92871172b018b325c04b9678a72e5",
+  "pages": 1,
+  "file": "0300.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4026.pdf",
+  "sha256": "70d44256c61f8e8e7ab80e3e8b612edf6e79208312762fc0012875b8d6d6c376",
+  "pages": 12,
+  "file": "0301.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4034.pdf",
+  "sha256": "78b28aafaa7f39cc52156e6cc9120a55d90808b211c2bc79377c62c2e78c4c31",
+  "pages": 2,
+  "file": "0302.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4043.pdf",
+  "sha256": "3b6b61ab2f892a15187857ab65c94009559c9aba14fb7229f7595dc7d046d2e5",
+  "pages": 2,
+  "file": "0303.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4047.pdf",
+  "sha256": "acc39f259cf4bcff7fb9af9120837258d9f7abbc5888cc95563099566d0173a2",
+  "pages": 1,
+  "file": "0304.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4079.pdf",
+  "sha256": "d9f591562b97149d855fb2c5805becc37dcf86ff10dcabcc15f85057b4ff5be7",
+  "pages": 1,
+  "file": "0305.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4079_after.pdf",
+  "sha256": "984aefdb6f0e7b4ab31a05ac1504f1ba72296be86bdbfd299dc08431af5cba02",
+  "pages": 1,
+  "file": "0306.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4079_after_1.25.pdf",
+  "sha256": "ab878c046544f22af3f67467890340acff45dfa238c0d2cbf8ccff76d0831ab1",
+  "pages": 1,
+  "file": "0307.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4090.pdf",
+  "sha256": "721ee82609d58bf5776f13db34f004e81251f74f4b257b384eb251e690bd7b0e",
+  "pages": 5,
+  "file": "0308.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4114.pdf",
+  "sha256": "6670cc3cffaef14769a69abb4a5833ce64c2074b81390889bf68a7ee50c268ab",
+  "pages": 2,
+  "file": "0309.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4125.pdf",
+  "sha256": "9b24b03cad9f3737c64538ad6abb302b0708cf024914473520c8de1167690b58",
+  "pages": 1,
+  "file": "0310.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4139.pdf",
+  "sha256": "8993f031eb8b36c396b82fb92375206652e459910167c929a8a12602d9f3353a",
+  "pages": 1,
+  "file": "0311.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4141.pdf",
+  "sha256": "b52e5399f3bd19b409287100ac0b1120b7b9252f9bb2378a0e3b79ae9112a6b0",
+  "pages": 1,
+  "file": "0312.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4147.pdf",
+  "sha256": "4defd4b1d812ad23dc2afeaf595efdb58128e5df08ba32578ea614e7576ff079",
+  "pages": 1,
+  "file": "0313.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4179.pdf",
+  "sha256": "c66cd46528d08ff789b7c3c96d49fd4d4fb2c900eee7633c9edfd3762d4476cf",
+  "pages": 1,
+  "file": "0314.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4180.pdf",
+  "sha256": "70d8b9280391b2ed659300520cfdefc3b6655fa744e0b4c0f8b65d780d59c383",
+  "pages": 2,
+  "file": "0315.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4182.pdf",
+  "sha256": "4429e1da49513d81ab1ee8a8bd11bd7ae3f2b37ebd1cae702edf84e57c05f166",
+  "pages": 1,
+  "file": "0316.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4224.pdf",
+  "sha256": "bcafdff82163bc0149839990dd29814d395d39665772309f1bb3a7ed4db6bb39",
+  "pages": 1,
+  "file": "0317.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4245.pdf",
+  "sha256": "5604e7d19e6b93b86ee3539269d1f4f38064c07428a9033ba76aad4b249ffa14",
+  "pages": 16,
+  "file": "0318.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4263.pdf",
+  "sha256": "d08a4d489b8372d7613c798ab48e9ecb64943b3f61b100295ec27ed1789067c3",
+  "pages": 1,
+  "file": "0319.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4363.pdf",
+  "sha256": "2ce5a1386932e391fbaa45a99992053a90c76ccd97c36a39a84dc48a565f20e0",
+  "pages": 1,
+  "file": "0320.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4388_BOZ1.pdf",
+  "sha256": "914841ffea312fbf12f5694536c6235acf86a6e7a0208543ae16fcdc86ade4a5",
+  "pages": 1,
+  "file": "0321.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4388_BUL1.pdf",
+  "sha256": "5ecfce2e935ba480567ac167298c3e2563e906ed9d4490045161e886bf4fac94",
+  "pages": 1,
+  "file": "0322.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4412.pdf",
+  "sha256": "030be33045282321661c799fe08fe13976ce081de42832f8aaf52d5f2f524c72",
+  "pages": 2,
+  "file": "0323.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4415.pdf",
+  "sha256": "09deeed3212b19146905e420b03a856c091e4e3b8ab7b67e59c425042ce7859f",
+  "pages": 1,
+  "file": "0324.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4423.pdf",
+  "sha256": "01e74c82d0597621b6a8e6fc2cc579f7fe82542962796bdb92f72171bd4b1444",
+  "pages": 3,
+  "file": "0325.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4435.pdf",
+  "sha256": "d782042c617f321acd33c5174cb0948be5ea90e8950de4fbfe3b3ce81cdd9899",
+  "pages": 3,
+  "file": "0326.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4479.pdf",
+  "sha256": "cd98bbaf4a49764d58d3ffa6528bc858adf6a92c4953ad2a4419152fcbcbf42e",
+  "pages": 1,
+  "file": "0327.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4484.pdf",
+  "sha256": "334d3c59e9a0a1cf666b58ab8adfd5b7e733bbe0f4f93684dc2f5f19b9526fe0",
+  "pages": 2,
+  "file": "0328.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4503.pdf",
+  "sha256": "9619f79f93d61df169a612820ff66251045f1d4ab6b67590975682cb0712ca76",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4505.pdf",
+  "sha256": "f3b5c00b956af6e1cf5465e77b019f1413662c83226a65ff7fd3880c0252306c",
+  "pages": 2,
+  "file": "0330.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4546.pdf",
+  "sha256": "d082d01a2afce69eeebbf405f00ce170730c0aa3ce78e3717aed80f2187ddbfa",
+  "pages": 2,
+  "file": "0331.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4564.pdf",
+  "sha256": "c3e25293194a233a4bac8ef3e52400c18b7a851032ec4bf5b8c58929b036bc50",
+  "pages": 1,
+  "file": "0332.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4571.pdf",
+  "sha256": "cdd5bb92e76877e58029cbd279ab9a7f21a59e7eafc74d0173300fe2ca02e3c6",
+  "pages": 6,
+  "file": "0333.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4599.pdf",
+  "sha256": "1988c413663452ea10422c27cca44cd90503a45d568db4ee606bd35a2b7b2fe6",
+  "pages": 2,
+  "file": "0334.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4614.pdf",
+  "sha256": "adb57b0b99c38ab6ec7940549caa5c1be60227cae6d9e319bfa6996176452f1e",
+  "pages": 3,
+  "file": "0335.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4639.pdf",
+  "sha256": "ab31f2f780428f9fd6089c809619d916710351d47332bad3da799c928d0535fb",
+  "pages": 1,
+  "file": "0336.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4670.pdf",
+  "sha256": "7450347200393571b62c96aa6c00256d924b9cd13b6d12c141717d144580f2f2",
+  "pages": 1,
+  "file": "0337.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4699.pdf",
+  "sha256": "dc2e711b10197b255e4d439da90b84944e8338ed4be480197e24b5fc0406da01",
+  "pages": 1,
+  "file": "0338.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4712_a.pdf",
+  "sha256": "91b7e2d6bc956f438ccd41b1a86527e56ff47a283304aa24edb69cef0b2fdf80",
+  "pages": 6,
+  "file": "0339.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4712_b.pdf",
+  "sha256": "cdd38950db8b1ceadb65d1e067ed8004e4a8ab6a217b6085fd9a25041205659e",
+  "pages": 6,
+  "file": "0340.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4716.pdf",
+  "sha256": "5189be17aba85b4a3f08cb2f7845d5f23419c5d01cbcd6719d38f89638fd9d02",
+  "pages": 2,
+  "file": "0341.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4751.pdf",
+  "sha256": "32d7276673eec39636207cfedd54f8275220b219e6b2ea74d6e33169a19df64d",
+  "pages": 26,
+  "file": "0342.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4755.pdf",
+  "sha256": "2e65034b7171a3f10fdddd3e40b0a346782ccbf5e088b0e7b027b8d569c019a7",
+  "pages": 1,
+  "file": "0343.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4790.pdf",
+  "sha256": "8d39cc1b1a5d04fb6c659d02b648038265395b13ecdee976ca7b5803111105aa",
+  "pages": 2,
+  "file": "0344.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4846.pdf",
+  "sha256": "75d4f69df107c3b77b9a8034a928898a0790b58c30f37baaed8fbda62d7f943f",
+  "pages": 1,
+  "file": "0345.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4896.pdf",
+  "sha256": "114305d8c8adea356dafebb60c2a84c3aa3598ae24e7b7ebe0952b2345e43c66",
+  "pages": 1,
+  "file": "0346.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4907.pdf",
+  "sha256": "13ec2697944e2f3f45d6bd3b22d3af206f356fbe29749a3abf845e4e8d597c0a",
+  "pages": 1,
+  "file": "0347.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4928.pdf",
+  "sha256": "c327f921abfba23a5c42d5c429ba99ded1cf5511521003aba6d2aff9c940d9cc",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4936.pdf",
+  "sha256": "57c680363f636e6e202c625ee49bd0181b6bf3883fbb7813c510175a263bb5a5",
+  "pages": 1,
+  "file": "0349.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4942.pdf",
+  "sha256": "4f8be2d81914b9cfd052fdf337b39b1f5f49abba39685c2dc3595c4cd35af678",
+  "pages": 1,
+  "file": "0350.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4943.pdf",
+  "sha256": "964e15a6a9f0d30d6e1e9949733ebcd030808f2a0e6f731580de884ee0cb6c62",
+  "pages": 1,
+  "file": "0351.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4944.pdf",
+  "sha256": "f9c362c3737dc1465e268b168b331425a6775cf616a2aed6f1b34489b7940860",
+  "pages": 1,
+  "file": "0352.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4965.pdf",
+  "sha256": "3d31c226df0d189ced80e039d01cf0f8820c1019681a0f0ca6264de277b7e982",
+  "pages": 2,
+  "file": "0353.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_4994.pdf",
+  "sha256": "b32f1c2fb60b9250d0f508d9db972d6d1b00d785a5c51a588de1de14ebdf4c49",
+  "pages": 1,
+  "file": "0354.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5001.pdf",
+  "sha256": "f27f5af73cb8c9d7fe99b7bbc24dee3585235f677c7e25f10005b1fe76f30ce9",
+  "pages": 1,
+  "file": "0355.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5044.pdf",
+  "sha256": "f9c07a2920eb97a2b917608ac2342d8bee6525fe39488384537eaf26cdf99248",
+  "pages": 3,
+  "file": "0356.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5049.pdf",
+  "sha256": "17512a1fec71570e440bb9d3351ce38f02381214295c2c48dd2006bbd60fea4e",
+  "pages": 3,
+  "file": "0357.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5054.pdf",
+  "sha256": "3e20c1b25f36ad61b1036120fe363bea5759fce480c68fcdc901cebd714696da",
+  "pages": 1,
+  "file": "0358.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5055.pdf",
+  "sha256": "a10eb97f2049f444d272f4e5e2dcfd1c64b4fc479ee317c85995d601dff14dd9",
+  "pages": 1,
+  "file": "0359.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5101.pdf",
+  "sha256": "bb14edc88014c0ce789e34851c38712175759b128eaa2a0883ec14ce8e997012",
+  "pages": 1,
+  "file": "0360.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5108.pdf",
+  "sha256": "1cc51ebd5f4ffb6cd2f285bcd8b445f1e06773d3afe3e34b8512eb8d852a371c",
+  "pages": 1,
+  "file": "0361.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5122.pdf",
+  "sha256": "7b936a4f4a509faef52fbb3e23caab39d16b66b4891b3790be370d70865da2d4",
+  "pages": 1,
+  "file": "0362.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5125.pdf",
+  "sha256": "a1d7295bfa0bb8e10401f906818396b740a648b5f3dd406b9ba98c0bc0e65133",
+  "pages": 1,
+  "file": "0363.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5319.pdf",
+  "sha256": "2a7d70ca7daa0531b3f19f30b7e4caa24d31caad9dfd1aab324cfd74bd9061c1",
+  "pages": 1,
+  "file": "0364.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5343_full.pdf",
+  "sha256": "c9b1233b86eefd5948f480c70b84c25647c66f9faca51e3abe9afe37e071d0a3",
+  "pages": 1,
+  "file": "0365.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5343_nofooter.pdf",
+  "sha256": "bad53eeb8b09c2b6435b53b4f7fcd4b038c83125e1d697f0244fcd95375fa10e",
+  "pages": 1,
+  "file": "0366.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5343_nopanels.pdf",
+  "sha256": "27c575d55f40b18717da210976e07c579d0974fb09e0522f459e7674ec4d934a",
+  "pages": 1,
+  "file": "0367.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5343_noshot.pdf",
+  "sha256": "a077c676b929b140d00e17866b8c2fb5b7d5c946d663631a33e74f42c0ffdc2d",
+  "pages": 1,
+  "file": "0368.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5343_notab.pdf",
+  "sha256": "eac23b4cfae275e37771ff57ff69ee83c0a9360ca1efea6e647b1880c330f3b7",
+  "pages": 1,
+  "file": "0369.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5343_repro-nopanels.pdf",
+  "sha256": "27c575d55f40b18717da210976e07c579d0974fb09e0522f459e7674ec4d934a",
+  "skip": "duplicate or original"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_5343_visible.pdf",
+  "sha256": "c1340cf78f354063670d35d6be84c723b71d4885e1d35ec90272cc979842bb62",
+  "pages": 1,
+  "file": "0371.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_annot_file_info.pdf",
+  "sha256": "fb21e4f86c1951793d84fe8de89a1ec9dc98b42d69614d7b9e3c6c3dc439aeca",
+  "pages": 1,
+  "file": "0372.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_delete_image.pdf",
+  "sha256": "47f70c73393cf5a100f1895b31ba7a53c30a85fcc5719d2b1198b1f8d2f26bc2",
+  "pages": 1,
+  "file": "0373.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_hierarchy.pdf",
+  "sha256": "1c7f65673b14f9d58bdc70f69438a1f08a01d4a6ffafc49eda8a97e50b30c514",
+  "pages": 1,
+  "file": "0374.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_natural.pdf",
+  "sha256": "58378b2f07bd3ae66c2084b363d91f2685d10511015c6c13179a58a58c55c75d",
+  "pages": 4,
+  "file": "0375.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_open2.pdf",
+  "sha256": "1c2efc4482eca896635e15792e64257c6d8e8a4d22afcfc6895e45ad8a3a7b3d",
+  "pages": 9,
+  "file": "0376.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_personinfo.pdf",
+  "sha256": "f9d6d1c2edb9c7a51e8df33dd8cf33498149135acc97fa42fa662206519df6a4",
+  "pages": 1,
+  "file": "0377.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/test_toc_count.pdf",
+  "sha256": "28b2a484d3f45a5e5fc4b3ed8429094aa4303c50e2c45393e5119c034881664c",
+  "pages": 6,
+  "file": "0378.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/text-find-ligatures.pdf",
+  "sha256": "e3d5f3d8b768d92e8bfb06ffbbb5fa46d3a331c6fe410ef7a51ecf7657d568bf",
+  "pages": 1,
+  "file": "0379.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/type3font.pdf",
+  "sha256": "497fd306c3a711e189aaa8ce597e2b67fd2bd73b221b841d56b641ac08b5e9b8",
+  "pages": 1,
+  "file": "0380.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/v110-changes.pdf",
+  "sha256": "8cab62b9631ffee58d2a1f226856db8e577277fb2e6885758a603d3e018f831f",
+  "pages": 4,
+  "file": "0381.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/resources/widgettest.pdf",
+  "sha256": "1d9bcacbb9f2debef70d1c790068806fd65637ee2fd755e0ba1ea97cee735f6a",
+  "pages": 1,
+  "file": "0382.pdf"
+ },
+ {
+  "source": "pymupdf/PyMuPDF-main/tests/test_4466.pdf",
+  "sha256": "d5f977a00f728d5e38a4974afd6a271a381176f7b44d45dcdb40bfabec696c0b",
+  "pages": 1,
+  "file": "0383.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/1406.2661",
+  "sha256": "ff5819e3a7b713c3bd3107b7de3d51fe0a347aa5d8444f0efdcf2345ef0a8b63",
+  "pages": 9,
+  "file": "0384.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/1512.03385",
+  "sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "pages": 12,
+  "file": "0385.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/1910.10683",
+  "sha256": "ad07e47cedf437a4156419ce5d3076e08a3e59bbfd6dac7cc53df1009cdcbe7f",
+  "pages": 67,
+  "file": "0386.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2001.08361",
+  "sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+  "pages": 30,
+  "file": "0387.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2005.11401",
+  "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+  "pages": 19,
+  "file": "0388.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2005.14165",
+  "sha256": "97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83",
+  "pages": 75,
+  "file": "0389.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2006.11239",
+  "sha256": "aee5e07a802e8dfd2a386374c94fd61d1d056cb7e1e0fec4f28e8120ff5d8505",
+  "pages": 25,
+  "file": "0390.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2010.11929",
+  "sha256": "8ce7b83971a14508ca711a27c875c9b6914c4f6767cf3150fb1ca6c07aa056d6",
+  "pages": 22,
+  "file": "0391.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2010.11934",
+  "sha256": "103ac12842e823ea17586ac16c2c82560e435237722ceb5d380a592c0df9f960",
+  "pages": 17,
+  "file": "0392.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2103.00020",
+  "sha256": "6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5",
+  "pages": 48,
+  "file": "0393.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2106.01345",
+  "sha256": "6ff675a7b8286ca7bf8e01e4b90a41bf5c90f4c3c007e17fdb4d24e26fd05e28",
+  "pages": 21,
+  "file": "0394.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2106.04554",
+  "sha256": "4d4d323f9f7d92c1c68a7747a896566d90c188bfb16c31504349e0226bd8b234",
+  "pages": 40,
+  "file": "0395.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2106.09685",
+  "sha256": "e9a0d3128767db616085dc0f4e6e455e672e89af823e8ed1282793682787395a",
+  "pages": 26,
+  "file": "0396.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2106.10328",
+  "sha256": "68d04d53073d8fe4cf7408f8e257caddcab0905ef5d5cd509c52ffcf04a87b8c",
+  "pages": 43,
+  "file": "0397.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2106.13760",
+  "sha256": "0f78fb22dacf9e13042c6bab3ab6f8a87c72f49b9ebf9c7f7aad3aa627af4ab4",
+  "pages": 54,
+  "file": "0398.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2106.15928",
+  "sha256": "d6a22007b9ed4c15bdb74a626d2b26806b9777be89251c3d9b09c9bb537ea538",
+  "pages": 10,
+  "file": "0399.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2107.03374",
+  "sha256": "ebae72ea0e8a5eb2ecbccdb985aec6cc1254a7c4d29e6d4de7866db1e66c4855",
+  "pages": 35,
+  "file": "0400.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2108.08818",
+  "sha256": "4a2f769179477b6d2d3b94e0bb5485fb30a765e9132a57d57ba10dc8069d0b8a",
+  "pages": 53,
+  "file": "0401.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2111.06377",
+  "sha256": "1b490443925c72a2b7c770f90dd797e248729ae34a57e1abfe9ed36751c4cc5b",
+  "pages": 14,
+  "file": "0402.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2112.10752",
+  "sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+  "pages": 45,
+  "file": "0403.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2201.11903",
+  "sha256": "7d9f878c23b460e4566aa4ec9201b1abfb3b8faefb2b1356e411cb90fef72a12",
+  "pages": 43,
+  "file": "0404.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2203.02155",
+  "sha256": "c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98",
+  "pages": 68,
+  "file": "0405.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2203.13474",
+  "sha256": "5901c27415d74500994fae2aaa16b4129313d16161673536d1c9b927a7bc524e",
+  "pages": 25,
+  "file": "0406.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2203.15556",
+  "sha256": "3fd3632a8ef48171bd25282990221d49535d75356192f068b3b2ebe08f2aedd4",
+  "pages": 36,
+  "file": "0407.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2204.02311",
+  "sha256": "1e88f1f3027cd1abecb1713c1c08a89137c7730582549ec7ca78ca329f3f975d",
+  "pages": 87,
+  "file": "0408.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2204.08387",
+  "sha256": "bd5395610755a49e6419c406e651906e688e7a0cfe155b3c43566469dfd641fe",
+  "pages": 10,
+  "file": "0409.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2302.13971",
+  "sha256": "2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "pages": 27,
+  "file": "0410.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2303.08774",
+  "sha256": "c33a66dadca2388d7b172d6293b00dc32b71110c6f38fafe0d41112e61be7774",
+  "pages": 100,
+  "file": "0411.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2305.10403",
+  "sha256": "485141e0b2073dc11b3926eb8e7736789f87faba85219a311bd6fa20a462f120",
+  "pages": 93,
+  "file": "0412.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2305.18290",
+  "sha256": "92cb3a2b71362acda98a789b03d88688fd33cf5fcf13f81d2b1de30ee7d3b67a",
+  "pages": 27,
+  "file": "0413.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2306.15595",
+  "sha256": "890702e3170e5b8e2fb55552bd86cd99b0aa4ddbb3670ae8c351faa575cfaf09",
+  "pages": 18,
+  "file": "0414.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2307.09288",
+  "sha256": "1df284ce95f783002074bfe8f21d47c646b396ceb1736ea3ec0ea212fc070d91",
+  "pages": 77,
+  "file": "0415.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2308.12950",
+  "sha256": "05ed05d2d76c420b6af4a1afe6e1dec99939ccf62c5a0c0a258b09cbe1889346",
+  "pages": 48,
+  "file": "0416.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2309.06180",
+  "sha256": "55b3b324d779a67c59dac2519445e3b07c14e6ff5c656fadb47a3d7b5997469e",
+  "pages": 16,
+  "file": "0417.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2309.16609",
+  "sha256": "5d4a9c3f6da9e9fa18a444bc3a663271dcf5ada36cc4c5dfe607a041619be798",
+  "pages": 59,
+  "file": "0418.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2310.06825",
+  "sha256": "dfbac4e7035344b305c947481f2e7e8a02f7a24a563917eb6e47f6591d14c5ae",
+  "pages": 9,
+  "file": "0419.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2312.00752",
+  "sha256": "adf70ed1803c85b1899dec3e21f3af0b124411439e8654b840ea65f7b9f52b2e",
+  "pages": 36,
+  "file": "0420.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2407.21783",
+  "sha256": "481f1599468f95a07d05e97fafe55bbe786dc1624c6f881bcb4c7d14c933d083",
+  "pages": 92,
+  "file": "0421.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2412.19437",
+  "sha256": "812a3fd645c80725354de9d831a6785503007a60681461407f64e97305fa9330",
+  "pages": 53,
+  "file": "0422.pdf"
+ },
+ {
+  "source": "https://arxiv.org/pdf/2501.12948",
+  "sha256": "b191b0a365a64b4ab2791d117069ed17a2933d03554a662ced58b37df52018f4",
+  "pages": 86,
+  "file": "0423.pdf"
+ }
+]
